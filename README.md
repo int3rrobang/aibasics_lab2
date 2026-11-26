@@ -139,9 +139,10 @@
 ## 5. Відтворення та структура репозиторію
 
 - **Виконані ноутбуки (зі збереженими виводами):**
-  - [`notebooks/Lab2_FineEnvs_Harness_Final.ipynb`](notebooks/Lab2_FineEnvs_Harness_Final.ipynb) — Частина 1 (3-класова класифікація `final` + аналіз помилок)
-  - [`notebooks/Lab2_FineEnvs_Reasoning_Final.ipynb`](notebooks/Lab2_FineEnvs_Reasoning_Final.ipynb) — Частина 2 (бінарний `reasoning`, комбіновані канали, `strict`-абляція, `ModernBERT`)
-- **Документація:** [`docs/FINEENVS_CHANNEL_DESIGN.md`](docs/FINEENVS_CHANNEL_DESIGN.md) (аудит парсера) · [`docs/DEFENSE.md`](docs/DEFENSE.md) (нотатки до захисту та Q&A)
+  - [`notebooks/Lab2_FineEnvs_Harness_Final.ipynb`](notebooks/Lab2_FineEnvs_Harness_Final.ipynb) — Частина 1 (3-класова класифікація `final` + `DeBERTa-v3-base` + аналіз помилок)
+  - [`notebooks/Lab2_FineEnvs_Reasoning_Final.ipynb`](notebooks/Lab2_FineEnvs_Reasoning_Final.ipynb) — Частина 2 (бінарний `reasoning`, комбіновані канали, `strict`-абляція, `ModernBERT-base`)
+  - [`notebooks/Lab2_FineEnvs_Ablations_CPU.ipynb`](notebooks/Lab2_FineEnvs_Ablations_CPU.ipynb) — **CPU-зведення всіх абляцій** (~1–2 хв без GPU: `strict` на `final`, контроль довжини, word-slices, bookends + графік, аудит системних промптів)
+- **Документація:** [`docs/FINEENVS_CHANNEL_DESIGN.md`](docs/FINEENVS_CHANNEL_DESIGN.md) (аудит парсера й вибір каналів)
 - **Запуск абляцій за зрізами/кроками** (використовує вже доданий [`data/fineenvs/fineenvs_final_full.csv`](data/fineenvs/fineenvs_final_full.csv)):
   ```bash
   uv run python scripts/reasoning_bookends_logreg.py
