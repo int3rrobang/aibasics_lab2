@@ -25,7 +25,11 @@ from sklearn.pipeline import FeatureUnion
 SEED = 42
 DATA_DIR = Path(__file__).resolve().parents[1] / "data" / "fineenvs"
 CSV_PATH = DATA_DIR / "fineenvs_final_full.csv"
-PARQUET_DIR = DATA_DIR / "parquet"
+_PARQUET_CANDIDATES = [
+    DATA_DIR / "parquet",
+    Path(__file__).resolve().parents[2] / "accent-probe" / "lab3" / "data" / "fineenvs" / "parquet",
+]
+PARQUET_DIR = next((p for p in _PARQUET_CANDIDATES if p.exists() and any(p.glob("claude-code-*.parquet"))), DATA_DIR / "parquet")
 
 FENCED = re.compile(r"```.*?```", re.DOTALL)
 INLINE = re.compile(r"`[^`]*`")
