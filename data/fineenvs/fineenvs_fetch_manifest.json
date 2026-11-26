@@ -1,0 +1,286 @@
+{
+  "repo": "FineEnvs/qwen38-27b-harbor-rollouts",
+  "repo_sha": "e96915b0a095850f73351806148f3435a3d68bc5",
+  "base": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet",
+  "shards": [
+    {
+      "harness": "claude-code",
+      "shard": 0,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0000.parquet",
+      "sha256": "3f7157ae025089714afb5029642e5ac21c336e6eff660c75bec43fe4c9c5c33b",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 1,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0001.parquet",
+      "sha256": "67ffc3b156f5eda07538d0c21f953034900c1fa44e9a28ae57a8178a265dda0d",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 2,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0002.parquet",
+      "sha256": "3f3e2c0062f9faad6eb4ad842af1d6d8c7f716eaebdaf576b36df19c7be0e7bf",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 3,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0003.parquet",
+      "sha256": "e4487501378fd6d7e76417d255b794d792664cbb71bf0c032c7fbc290eecfb98",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 4,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0004.parquet",
+      "sha256": "43b67e81349dab8131b3f1bcb69ff40bd1af4cc8eb0077894aa53f441ecf3981",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 5,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0005.parquet",
+      "sha256": "15729ad9e8cdddd76c59df9c93270645230b1c90587fefc4b77ad10bf8ce3ea3",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 6,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0006.parquet",
+      "sha256": "4496d0bb2a54a577d1853ef50c9de8fcb147f4cab84e6fe01a5545e5cc7076cc",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 7,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0007.parquet",
+      "sha256": "159abf73215534866cf28d8be6a3bd39618a2561752bcda959b5dc2c7e446294",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 8,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0008.parquet",
+      "sha256": "91ba9edc13aa9ec0a2c89beb5e07bb1b70ad9ff354122b1cf5366cba86376727",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 9,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0009.parquet",
+      "sha256": "e5c6412dfffddc9da9134d6cf0eabd9922a909e1df3a3e088373647431368977",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 10,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0010.parquet",
+      "sha256": "8eda25f33967893f5705e95050945a12edfd53bb34b453c6c29a2f7f0ce863fd",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 11,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0011.parquet",
+      "sha256": "175334ed0d113d7d397be0f5c98baab0e99c013e918a0e57f021ceb6583f0f10",
+      "rows": 64
+    },
+    {
+      "harness": "claude-code",
+      "shard": 12,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/claude-code/train/0012.parquet",
+      "sha256": "c1598f0a6806926c1ccc495a0939b099883d7f9b9c7adf225792e6985fae0406",
+      "rows": 13
+    },
+    {
+      "harness": "codex",
+      "shard": 0,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0000.parquet",
+      "sha256": "ca80166ea532ecbc3414677c7159440eefd301daf067e23384b0c22a5247e0d4",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 1,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0001.parquet",
+      "sha256": "e86cdb4c8aaeffd7f5f4f86a04c0c6fab53e94f9185903941327dcc94728ade7",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 2,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0002.parquet",
+      "sha256": "e5225ef9ffb07a0a21c5662287143e09536bcc13f57d99db7401d2eff4c27801",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 3,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0003.parquet",
+      "sha256": "13d9c60a14cc077f114d2b21f60ba0d8bc51ea06abaa6c75d04eacc4e5b2f2b7",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 4,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0004.parquet",
+      "sha256": "257bb03c4183409108b1cca6d4f892444062d9d06d2dd3f7d3e7418bc1b74112",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 5,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0005.parquet",
+      "sha256": "b3005e66b725a4da4f9c3989338f3259089aa7ecea515cc8a1be36be527b89d7",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 6,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0006.parquet",
+      "sha256": "5e1f3ac35dfd31638c34277d7f897b79a53e5be623a39c3dd6a50701a1b742ee",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 7,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0007.parquet",
+      "sha256": "629d59b4b481d482003e731d8d82049d1773fa1c722ce64422286820e1e10952",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 8,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0008.parquet",
+      "sha256": "8df33c18fbd0e26af3f42e6516032e9742e9dd063d3fe75efed34f6a33aa9167",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 9,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0009.parquet",
+      "sha256": "90c7512648d771cf7512643c7d023a3b9748f96e0423a6b707e2a7747c77bd51",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 10,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0010.parquet",
+      "sha256": "6c14312c5ea5c69010c505f9701e4da4c35b6a4742719e579aed70c760cd5254",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 11,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0011.parquet",
+      "sha256": "2af7c1b42de460f9c300957041905014d57f4e38a1a552cb5cf9a2709f7fc95c",
+      "rows": 64
+    },
+    {
+      "harness": "codex",
+      "shard": 12,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/codex/train/0012.parquet",
+      "sha256": "5fc6480243349eac3406ebce36b8cfef6c4ed6fc20bef0bdde32107650a4e636",
+      "rows": 29
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 0,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0000.parquet",
+      "sha256": "28742e4f09178f40e3b46a92432c097677f80b77aea0f15c4cac86fe2cb42f6b",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 1,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0001.parquet",
+      "sha256": "d6df7c6559cd3c0d1b58af7041db3d3d3d0cea8f658c9a83a1fb0eea3f3f716d",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 2,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0002.parquet",
+      "sha256": "f8bf832299beca6d6b67708e335a745be2cd86e51ad5cae488a67c3c3368ef87",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 3,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0003.parquet",
+      "sha256": "55e5d4520ae58fd7e2468ff2d5007175f2495b12cdf445f5ae00d2dd00e938fd",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 4,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0004.parquet",
+      "sha256": "7c2480315da9cf4872bf1c0794bf598dec9d2d81e8587442c1b6e35a325a7b21",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 5,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0005.parquet",
+      "sha256": "32fce78c5ba9199529d4cdad15d22a489e209ab2383dc7e9157e67101369d0f6",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 6,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0006.parquet",
+      "sha256": "19518c7fb28858c2a8fed353510804389a323cfee929a1e491b728c2bdd4c89d",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 7,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0007.parquet",
+      "sha256": "381ad7665ab38f198095c0f6d50a2737b51187af623f83fc9c3d65965343d646",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 8,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0008.parquet",
+      "sha256": "eb7ae43924faf90eb7db259d9aed4c60332b28a2a60050145ef1bb02a7f40591",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 9,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0009.parquet",
+      "sha256": "461db438b177aef9ee4fb45d7a0b1903907347240712a6d7a9ccad1ca2df4b6b",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 10,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0010.parquet",
+      "sha256": "02e2d32f4fa2b799495d28cab153116b3a6c81127bc7640b8bf5fc5da9bfdf00",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 11,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0011.parquet",
+      "sha256": "668871a0d97f53591a7f0522056e44e198881352203d965ab75e901fb3e5bbf2",
+      "rows": 64
+    },
+    {
+      "harness": "mini-swe-agent",
+      "shard": 12,
+      "url": "https://huggingface.co/datasets/FineEnvs/qwen38-27b-harbor-rollouts/resolve/refs%2Fconvert%2Fparquet/mini-swe-agent/train/0012.parquet",
+      "sha256": "331e39589ce933af788062d556b11143d1a3bce7e2027e4d0b65755f3b688349",
+      "rows": 42
+    }
+  ],
+  "rows": 2388,
+  "per_harness": {
+    "claude-code": 781,
+    "codex": 797,
+    "mini-swe-agent": 810
+  }
+}

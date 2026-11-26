@@ -1,0 +1,16 @@
+[project]
+name = "lab2-harness-classification"
+version = "0.1.0"
+description = "Harness classification from agent traces (Lab 2 — Foundations of AI)"
+readme = "README.md"
+authors = [
+    { name = "int3rrobang", email = "80174663+int3rrobang@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+]

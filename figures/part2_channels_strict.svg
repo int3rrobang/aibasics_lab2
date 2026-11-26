@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 320" width="760" height="320" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="760" height="320" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="24" y="34" font-size="16" font-weight="700" fill="#0f172a">Part 2: Baseline vs. Strict Ablation (Claude Code vs Codex)</text>
+  <text x="24" y="54" font-size="12.5" fill="#64748b">Matched tasks (n = 1,494; test = 300) · Strict removes tool/harness terms &amp; markdown</text>
+
+  <!-- Legend -->
+  <rect x="520" y="36" width="12" height="12" rx="2" fill="#93c5fd"/>
+  <text x="537" y="46" font-size="12" fill="#334155">Baseline</text>
+  <rect x="605" y="36" width="12" height="12" rx="2" fill="#2563eb"/>
+  <text x="622" y="46" font-size="12" fill="#0f172a">Strict</text>
+
+  <!-- Gridlines: 0.45 to 0.95 -> x from 240 to 710 (width 470 for 0.50 span => 940 px/1.0) -->
+  <line x1="240" y1="74" x2="240" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="287" y1="74" x2="287" y2="274" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="381" y1="74" x2="381" y2="274" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="475" y1="74" x2="475" y2="274" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="569" y1="74" x2="569" y2="274" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="663" y1="74" x2="663" y2="274" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="287" y="69" font-size="11" text-anchor="middle" fill="#ef4444">chance (0.50)</text>
+
+  <!-- Group 1: ModernBERT reasoning (0.6667 base, 0.6467 strict) -->
+  <text x="228" y="102" font-size="13" text-anchor="end" fill="#0f172a">ModernBERT (reasoning)</text>
+  <rect x="240" y="82" width="203.7" height="14" rx="3" fill="#93c5fd"/>
+  <text x="450" y="93" font-size="11.5" fill="#475569">0.6667</text>
+  <rect x="240" y="98" width="184.9" height="14" rx="3" fill="#2563eb"/>
+  <text x="431" y="109" font-size="11.5" font-weight="600" fill="#0f172a">0.6467 (-2.0 pp)</text>
+
+  <!-- Group 2: TF-IDF LogReg reasoning (0.6767 base, 0.6533 strict) -->
+  <text x="228" y="150" font-size="13" text-anchor="end" fill="#0f172a">TF-IDF LogReg (reasoning)</text>
+  <rect x="240" y="130" width="213.1" height="14" rx="3" fill="#93c5fd"/>
+  <text x="459" y="141" font-size="11.5" fill="#475569">0.6767</text>
+  <rect x="240" y="146" width="191.1" height="14" rx="3" fill="#2563eb"/>
+  <text x="437" y="157" font-size="11.5" font-weight="600" fill="#0f172a">0.6533 (-2.3 pp)</text>
+
+  <!-- Group 3: TF-IDF LogReg combined (0.8267 base, 0.8167 strict) -->
+  <text x="228" y="198" font-size="13" text-anchor="end" fill="#0f172a">TF-IDF LogReg (final+mid+reas)</text>
+  <rect x="240" y="178" width="354.1" height="14" rx="3" fill="#93c5fd"/>
+  <text x="600" y="189" font-size="11.5" fill="#475569">0.8267</text>
+  <rect x="240" y="194" width="344.7" height="14" rx="3" fill="#2563eb"/>
+  <text x="591" y="205" font-size="11.5" font-weight="600" fill="#0f172a">0.8167 (-1.0 pp)</text>
+
+  <!-- Group 4: ModernBERT combined (0.8967 base, 0.8467 strict) -->
+  <text x="228" y="246" font-size="13" text-anchor="end" font-weight="700" fill="#4338ca">ModernBERT (final+mid+reas)</text>
+  <rect x="240" y="226" width="419.9" height="14" rx="3" fill="#a5b4fc"/>
+  <text x="666" y="237" font-size="11.5" fill="#475569">0.8967</text>
+  <rect x="240" y="242" width="372.9" height="14" rx="3" fill="#4f46e5"/>
+  <text x="619" y="253" font-size="11.5" font-weight="700" fill="#4338ca">0.8467 (-5.0 pp)</text>
+
+  <!-- X-axis -->
+  <line x1="240" y1="274" x2="710" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="240" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.45</text>
+  <text x="287" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.50</text>
+  <text x="381" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.60</text>
+  <text x="475" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.70</text>
+  <text x="569" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.80</text>
+  <text x="663" y="294" font-size="11.5" text-anchor="middle" fill="#64748b">0.90</text>
+</svg>
